@@ -1,0 +1,28 @@
+{
+  "name": "db-utility",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "bin": {
+    "db-utility": "index.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.946.0",
+    "@aws-sdk/credential-providers": "^3.946.0",
+    "@types/pg": "^8.15.6",
+    "@types/yargs": "^17.0.35",
+    "chalk": "^5.6.2",
+    "mongodb": "^7.0.0",
+    "mysql2": "^3.15.3",
+    "ora": "^9.0.0",
+    "pg": "^8.16.3",
+    "yargs": "^18.0.0",
+    "zod": "^4.1.13"
+  }
+}
