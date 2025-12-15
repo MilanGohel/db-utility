@@ -1,8 +1,8 @@
 {
-  "name": "db-utility",
+  "name": "db-util",
+  "version": "1.0.7",
   "module": "index.ts",
   "type": "module",
-  "private": true,
   "devDependencies": {
     "@types/bun": "latest"
   },
@@ -10,7 +10,7 @@
     "typescript": "^5"
   },
   "bin": {
-    "db-utility": "index.ts"
+    "db-util": "index.ts"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.946.0",

@@ -1,7 +1,6 @@
 export interface BaseDbConfig {
     type: "mysql" | "postgres" | "mongo";
     backupDir: string;
-    uri: string;
 }
 
 

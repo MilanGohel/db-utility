@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import type { DbConfig } from "@types/dbConfig";
+import type { DbConfig } from "../types/types";
 
 export function loadConfig(configPath: string): DbConfig {
     const abs = path.resolve(configPath);
